@@ -6,13 +6,30 @@ app.secret_key = "secret123"
 # Dummy login credentials
 USER_CREDENTIALS = {"username": "admin", "password": "1234"}
 
-# Food menu items
+# Food menu items (all fixed!)
 menu = [
-    {"id": 1, "name": "Chicken Biryani", "price": 250, "photo": "https://i.ibb.co/nBf1vpb/chicken-biryani.jpg"},
+    {"id": 1, "name": "Chicken Biryani", "price": 250, "photo": "https://www.thespruceeats.com/thmb/XDBL9gA6A6nYWUdsRZ3QwH084rk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/SES-chicken-biryani-recipe-7367850-hero-A-ed211926bb0e4ca1be510695c15ce111.jpg"},
     {"id": 2, "name": "Paneer Butter Masala", "price": 180, "photo": "https://i.ibb.co/f0bP7kk/paneer-butter-masala.jpg"},
     {"id": 3, "name": "Masala Dosa", "price": 80, "photo": "https://i.ibb.co/2M4dmvJ/masala-dosa.jpg"},
     {"id": 4, "name": "Veg Fried Rice", "price": 120, "photo": "https://i.ibb.co/GJxYvMg/veg-fried-rice.jpg"},
     {"id": 5, "name": "Pizza Margherita", "price": 220, "photo": "https://i.ibb.co/ZBZz8N1/pizza-margherita.jpg"},
+    {"id": 6, "name": "Mutton Curry", "price": 300, "photo": "https://i.ibb.co/Xkwn5mN/mutton-curry.jpg"},
+    {"id": 7, "name": "Idli Sambar", "price": 60, "photo": "https://i.ibb.co/nDPpTwj/idli-sambar.jpg"},
+    {"id": 8, "name": "Fish Fry", "price": 220, "photo": "https://i.ibb.co/Y7fjDT8/fish-fry.jpg"},
+    {"id": 9, "name": "Chole Bhature", "price": 100, "photo": "https://i.ibb.co/j4pHJnS/chole-bhature.jpg"},
+    {"id": 10, "name": "Dal Tadka", "price": 90, "photo": "https://i.ibb.co/YcQ7ygj/dal-tadka.jpg"},
+    {"id": 11, "name": "Butter Naan", "price": 40, "photo": "https://i.ibb.co/Q7RdxjP/butter-naan.jpg"},
+    {"id": 12, "name": "Tandoori Chicken", "price": 280, "photo": "https://i.ibb.co/0h2BMLC/tandoori-chicken.jpg"},
+    {"id": 13, "name": "Pasta Alfredo", "price": 150, "photo": "https://i.ibb.co/Y0yQ6Jz/pasta-alfredo.jpg"},
+    {"id": 14, "name": "Burger & Fries", "price": 180, "photo": "https://i.ibb.co/nf2z5JL/burger-fries.jpg"},
+    {"id": 15, "name": "Pizza Veggie", "price": 220, "photo": "https://i.ibb.co/ZBZz8N1/pizza-margherita.jpg"},
+    {"id": 16, "name": "Spring Rolls", "price": 120, "photo": "https://i.ibb.co/8Kgy2LQ/spring-rolls.jpg"},
+    {"id": 17, "name": "Chicken Shawarma", "price": 160, "photo": "https://i.ibb.co/X7kTtGP/chicken-shawarma.jpg"},
+    {"id": 18, "name": "Egg Curry", "price": 110, "photo": "https://i.ibb.co/vDcZ9HB/egg-curry.jpg"},
+    {"id": 19, "name": "Pani Puri", "price": 50, "photo": "https://i.ibb.co/tD4bwN7/pani-puri.jpg"},
+    {"id": 20, "name": "Samosa", "price": 30, "photo": "https://i.ibb.co/9ySyf8N/samosa.jpg"},
+    {"id": 21, "name": "Rasgulla", "price": 40, "photo": "https://i.ibb.co/WcVbydL/rasgulla.jpg"},
+    {"id": 22, "name": "Gulab Jamun", "price": 50, "photo": "https://i.ibb.co/DV5S8PG/gulab-jamun.jpg"}
 ]
 
 @app.route("/", methods=["GET", "POST"])
